@@ -12,17 +12,26 @@ Keywords: `retry` · `backoff` · `exponential-backoff` · `jitter` · `circuit-
 
 ## Install
 
+Direct from GitHub — this works today, before the first PyPI release:
+
+```bash
+pip install git+https://github.com/Its2Pawan/retryforge
+```
+
+Pin a release tag once one exists:
+
+```bash
+pip install git+https://github.com/Its2Pawan/retryforge@v0.1.0
+```
+
+From PyPI — after the first PyPI publish (see
+[docs/PUBLISHING.md](docs/PUBLISHING.md)):
+
 ```bash
 pip install retryforge
 ```
 
-From source (until the first PyPI release):
-
-```bash
-git clone https://github.com/Its2Pawan
-cd retryforge
-pip install .
-```
+Requires Python >= 3.9. No runtime dependencies.
 
 ## Quickstart (sync)
 
