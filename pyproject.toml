@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retryforge"
+version = "0.1.0"
+description = "Smart retries for Python: exponential backoff, jitter, result/exception predicates, circuit breaker, sync + async. Stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Pawan Kumar" },
+]
+keywords = [
+    "retry", "backoff", "exponential-backoff", "jitter", "circuit-breaker",
+    "resilience", "asyncio", "decorator", "fault-tolerance", "its2pawan",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://its2pawan.us.ci"
+GitHub = "https://github.com/Its2Pawan"
+HQ = "https://its2pawan.github.io/its2pawan-hq/"
+Sponsor = "https://github.com/sponsors/ALLAY-XD-20"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+retryforge = ["py.typed"]
